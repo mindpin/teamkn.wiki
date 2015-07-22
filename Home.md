@@ -16,6 +16,12 @@ Responsive, Resilient, Elastic, Message Driven
 
 ----------------
 
+**草图集**
+
+构思过程中画的草图都放在这里了：[[草图集]]
+
+----------------
+
 **相关概念**
 
 **[[stream]] - 工作序列**
@@ -27,9 +33,6 @@ Responsive, Resilient, Elastic, Message Driven
 他会把自己要做的事情拆分成多个序列。
 
 但是无论如何拆分，最终他们都是要合并到一个主序列上的（main stream）
-
-![](http://i.teamkn.com/i/a4HsnsyG.png)
-
 
 **[[order]] - 顺序**
 
