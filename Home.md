@@ -40,7 +40,7 @@ Responsive, Resilient, Elastic, Message Driven
 **trello 的逻辑**
 
 trello 的层级关系：  
-`Board -> List -> Card`
+`Board -> List -> Card -> Checklist`
 
 ----------------
 
@@ -75,3 +75,12 @@ trello 的层级关系：
 子工作序列可能有两种构成方式：（还不确定用哪种）
 - parent - child 方式。优点：直观。缺点：视图和结构相对繁琐。
 - filter 方式。优点：视图和结构简洁。缺点：不直观。
+
+
+--------------
+
+**设计步骤**
+
+- 第一阶段  
+  一个简单的无数据库依赖的静态页面工具，使用本地存储。  
+  我能用这个工具对目前团队的工作进行记录和管理，并且生成简报。  
